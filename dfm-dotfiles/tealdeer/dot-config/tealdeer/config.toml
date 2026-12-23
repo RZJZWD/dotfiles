@@ -1,3 +1,2 @@
-cache_dir = "~/.tldr"
 [updates]
 auto_update = false

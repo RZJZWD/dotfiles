@@ -9,6 +9,11 @@
 
 > 多根与 `dfm repo/update/push/status` 已实现；仓库介绍待补写。
 
+## 系统依赖
+
+- `lua5.4`：`z.lua` 插件需要，`sudo apt install lua5.4`
+- `fzf`：由 zinit 自动下载，无需系统安装
+
 文档：
 
 - [docs/design.md](docs/design.md) — 设计（公私分离、契约、DFM 命令）

@@ -234,6 +234,9 @@ config.keys = {
     -- 复制粘贴快捷键
     {key = 'c', mods = 'CTRL|SHIFT', action = wezterm.action.CopyTo 'Clipboard'},
     {key = 'v', mods = 'CTRL|SHIFT', action = wezterm.action.PasteFrom 'Clipboard'},
+
+    -- Shift+Enter 发送换行符（供 OpenCode 等多行输入换行；不启用 kitty 协议，避免中文输入法异常）
+    {key = 'Enter', mods = 'SHIFT', action = wezterm.action.SendString('\n')},
 }
 
 
